@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T23:25:48.208607+00:00",
+  "generatedAt": "2026-12-07T23:49:45.405987+00:00",
   "games": {
     "usa:Powerball": {
       "status": "ok",
-      "updated": "November 30, 2026",
+      "updated": "December 7, 2026",
       "period": "Current 5/69 + 1/26 format: Oct. 7, 2015–Aug. 19, 2026",
       "main": [
         21,
@@ -20,8 +20,8 @@
         "21": 128,
         "61": 127,
         "64": 126,
-        "23": 121,
-        "28": 121
+        "28": 122,
+        "23": 121
       },
       "specialCounts": {
         "21": 128
@@ -35,7 +35,7 @@
     },
     "usa:Mega Millions": {
       "status": "ok",
-      "updated": "November 30, 2026",
+      "updated": "December 7, 2026",
       "period": "Current 5/70 + 1/24 format: Apr. 8, 2025–Aug. 21, 2026",
       "main": [
         10,
@@ -48,14 +48,14 @@
         10
       ],
       "mainCounts": {
-        "49": 20,
-        "10": 19,
+        "49": 21,
+        "10": 20,
         "18": 19,
         "40": 19,
         "42": 19
       },
       "specialCounts": {
-        "10": 19
+        "10": 20
       },
       "sources": [
         {
@@ -66,7 +66,7 @@
     },
     "korea:Lotto 6/45": {
       "status": "ok",
-      "updated": "2026년 11월 30일",
+      "updated": "2026년 12월 7일",
       "period": "Official cumulative statistics: draws 1–1,238; bonus numbers excluded",
       "localizedPeriod": {
         "ko": "동행복권 공식 누적 통계 · 제1회–제1,238회 · 보너스 번호 제외"
@@ -84,7 +84,7 @@
         "13": 184,
         "27": 184,
         "18": 183,
-        "12": 180,
+        "12": 181,
         "45": 177
       },
       "sources": [
@@ -154,23 +154,23 @@
     },
     "uk:Lotto": {
       "status": "ok",
-      "updated": "November 30, 2026",
+      "updated": "December 7, 2026",
       "period": "Past 12 months under the current 6/59 format",
       "main": [
         10,
         12,
         33,
-        34,
         36,
-        40
+        40,
+        47
       ],
       "mainCounts": {
-        "34": 59,
-        "10": 44,
-        "40": 40,
-        "33": 38,
-        "12": 28,
-        "36": 26
+        "10": 48,
+        "40": 44,
+        "33": 39,
+        "12": 32,
+        "36": 30,
+        "47": 24
       },
       "sources": [
         {
